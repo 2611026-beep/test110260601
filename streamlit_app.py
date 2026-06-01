@@ -14,8 +14,8 @@ st.markdown("---")
 # 3. 사이드바 - 정보 입력창
 st.sidebar.header("📝 정보 입력하기")
 name = st.sidebar.text_input("이름", "87세할머니의끌어치기")
-role = st.sidebar.text_input("직무 / 역할", "파이썬 웹 개발자")
-motto = st.sidebar.text_input("좌우명", "어제보다 성장하는 오늘")
+role = st.sidebar.text_input("직무 / 역할", "노인정 넘버원 퀸카 ( 홍삼 캔디 99999개 보유)")
+motto = st.sidebar.text_input("좌우명", "어장크기 ㄴ럽혀가는 바쁜 할배들 서울에서 대전대구 전국허세들 다 모여주세요 연양갱주세요")
 
 # 기술 스택 선택 (멀티셀렉트)
 skills = st.sidebar.multiselect(
